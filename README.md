@@ -195,7 +195,7 @@ Through this project, I gained practical experience in:
 
 ## 👩‍💻 Author
 
-**Srushti R Patil**
+**Srushti**
 
 Aspiring **AI & Data Professional** passionate about:
 
